@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "showcase-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 5173
+    },
+    {
+      "name": "ruffy-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "ruffy", "run", "dev", "--", "--port", "5174"],
+      "port": 5174
+    }
+  ]
+}
